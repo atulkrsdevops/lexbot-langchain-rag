@@ -4,7 +4,11 @@ A conversational RAG chatbot for legal document analysis built with **LangChain*
 
 Upload any legal document → ask questions → get cited answers → ask follow-ups with context.
 
----
+## Demo
+
+![LexBot Termination Clause](screenshots/lexbot1.jpg)
+
+![LexBot IP Rights Follow-up](screenshots/lexbot2.jpg)
 
 ## What Makes This Different
 

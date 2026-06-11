@@ -6,9 +6,9 @@ Upload any legal document → ask questions → get cited answers → ask follow
 
 ## Demo
 
-![LexBot Termination Clause](screenshots/lexbot1.jpg)
+![LexBot Termination Clause](screenshots/Lex1.jpg)
 
-![LexBot IP Rights Follow-up](screenshots/lexbot2.jpg)
+![LexBot IP Rights Follow-up](screenshots/Lex2.jpg)
 
 ## What Makes This Different
 
